@@ -211,7 +211,6 @@ go build -o /dev/null ./examples/stream
 - [`docs/api/README.md`](docs/api/README.md) — Tiingo 문서 사이트 23페이지를 변환한 md +
   Tiingo 공식 `llms.txt`/`llms-full.txt` 원본. 재생성은 `./scripts/fetch-docs.sh` 와
   `cd tools/gendocs && npm run gen`.
-- 설계·계획: [`docs/superpowers/`](docs/superpowers/)
 
 ## 라이선스
 
